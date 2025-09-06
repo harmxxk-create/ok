@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: #cce6ff; /* light pastel blue */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 70px;
+      color: #66b3ff;
+      text-shadow: 3px 3px #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 span {
+      display: block;
+      font-size: 60px;
+      color: #99ccff;
+    }
+
+    .cake {
+      margin-top: 20px;
+      font-size: 80px;
+    }
+
+    /* Cute floating shapes (bubbles/stars) */
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: float 6s infinite ease-in-out;
+    }
+
+    .bubble.small {
+      width: 20px;
+      height: 20px;
+      background: #fff;
+    }
+
+    .bubble.medium {
+      width: 40px;
+      height: 40px;
+      background: #ffe6ff;
+    }
+
+    .bubble.large {
+      width: 60px;
+      height: 60px;
+      background: #e6f7ff;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-40px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+</head>
+<body>
+  <h1>HAPPY <span>BIRTHDAY</span></h1>
+  <div class="cake">🎂</div>
+
+  <!-- Cute bubbles floating -->
+  <div class="bubble small" style="top:10%; left:20%;"></div>
+  <div class="bubble medium" style="top:40%; left:70%;"></div>
+  <div class="bubble large" style="top:70%; left:30%;"></div>
+  <div class="bubble small" style="top:80%; left:80%;"></div>
+  <div class="bubble medium" style="top:20%; left:50%;"></div>
+</body>
+</html>
